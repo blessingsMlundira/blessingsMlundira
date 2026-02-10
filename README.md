@@ -71,15 +71,15 @@
 <div align="center">
 
 ### 🌳 **Life Tree Website**
-A clean, modern web platform focused on impactful digital experiences.
+Transforming care delivery into a smarter, more adaptive system, a living operational ecosystem for modern healthcare — alive, adaptive, and always learning.
 
 🔗 **Live Demo:**  
 👉 https://life-tree-website.netlify.app/
 
 ---
 
-### 🍽️ **Super Menu 265**
-A dynamic restaurant menu web application designed for simplicity and speed.
+### 🍽️ **Smart Menu 265**
+A dynamic restaurant menu application designed for simplicity and speed.
 
 🔗 **Live Demo:**  
 👉 https://smart-menu-website.netlify.app
